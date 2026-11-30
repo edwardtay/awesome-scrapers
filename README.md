@@ -37,13 +37,13 @@ LLMs understand page structure, extract via natural language, and output LLM-rea
 
 | Tool | Stars | Language | Description |
 |------|-------|----------|-------------|
-| [Firecrawl](https://github.com/firecrawl/firecrawl) | 208k | TypeScript | Websites → LLM-ready markdown or structured data via API. |
+| [Firecrawl](https://github.com/firecrawl/firecrawl) | 214k | TypeScript | Websites → LLM-ready markdown or structured data via API. |
 | [browser-use](https://github.com/browser-use/browser-use) | 122k | Python | AI agents that control a browser to complete tasks autonomously. |
 | [Crawl4AI](https://github.com/unclecode/crawl4ai) | 88k | Python | LLM-friendly web crawler with structured extraction. |
 | [Docling](https://github.com/docling-project/docling) | 71k | Python | IBM, parse PDFs, DOCX into AI-ready output. |
 | [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | 33k | Python | Graph pipelines + LLMs to extract data via plain English. |
 | [Stagehand](https://github.com/browserbase/stagehand) | 26k | TypeScript | Browser automation combining natural language with code precision. |
-| [Skyvern](https://github.com/Skyvern-AI/skyvern) | 23k | Python | Browser workflows with computer vision + LLMs, no selectors needed. |
+| [Skyvern](https://github.com/Skyvern-AI/skyvern) | 24k | Python | Browser workflows with computer vision + LLMs, no selectors needed. |
 | [Jina Reader](https://github.com/jina-ai/reader) | 12k | TypeScript | Any URL → LLM-friendly markdown with vision model support. |
 | [llm-scraper](https://github.com/mishushakov/llm-scraper) | 7k | TypeScript | Structured data from any webpage using LLMs with Zod schemas. |
 | [Spider](https://github.com/spider-rs/spider) | 3k | Rust | Async, configurable web crawler with streaming and browser support. |
@@ -56,7 +56,7 @@ The cat-and-mouse game of modern scraping.
 
 | Tool | Stars | Language | Description |
 |------|-------|----------|-------------|
-| [Scrapling](https://github.com/D4Vinci/Scrapling) | 105k | Python | Adaptive scraping with built-in anti-detection and auto-matching. |
+| [Scrapling](https://github.com/D4Vinci/Scrapling) | 107k | Python | Adaptive scraping with built-in anti-detection and auto-matching. |
 | [SeleniumBase](https://github.com/seleniumbase/SeleniumBase) | 13k | Python | Browser automation with UC (Undetected Chrome) mode. |
 | [Camoufox](https://github.com/daijro/camoufox) | 14k | Python | Firefox-based browser automation project with fingerprint-management features. |
 | [curl_cffi](https://github.com/lexiforest/curl_cffi) | 7k | Python | HTTP client with browser TLS/JA3/HTTP2 fingerprint impersonation. |
@@ -177,7 +177,7 @@ Pull clean text out of messy HTML. Essential for LLM/RAG pipelines.
 
 | Tool | Stars | Description |
 |------|-------|-------------|
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 210k | YouTube and 1000+ sites (fork of youtube-dl). |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 212k | YouTube and 1000+ sites (fork of youtube-dl). |
 | [lux](https://github.com/iawia002/lux) | 32k | Go video downloader, 40+ sites (formerly annie). |
 | [spotdl](https://github.com/spotDL/spotify-downloader) | 27k | Spotify tracks/playlists with metadata and album art. |
 | [gallery-dl](https://github.com/mikf/gallery-dl) | 21k | Image galleries from 100+ sites (Pixiv, Twitter, Reddit). |
@@ -192,7 +192,7 @@ Pull clean text out of messy HTML. Essential for LLM/RAG pipelines.
 | [Unstructured](https://github.com/Unstructured-IO/unstructured) | 16k | Python | ETL pipeline for documents → structured data for LLMs. |
 | [pdfplumber](https://github.com/jsvine/pdfplumber) | 11k | Python | Text, tables, and layout from PDFs with precision. |
 | [PyMuPDF](https://github.com/pymupdf/PyMuPDF) | 11k | Python | Fast PDF/XPS/EPUB extraction and rendering. |
-| [Tabula](https://github.com/tabulapdf/tabula) | 7k | Java | Data tables from PDFs. ⚠️ |
+| [Tabula](https://github.com/tabulapdf/tabula) | 8k | Java | Data tables from PDFs. ⚠️ |
 | [pdfminer.six](https://github.com/pdfminer/pdfminer.six) | 7k | Python | PDF text extraction with layout analysis. |
 | [Camelot](https://github.com/camelot-dev/camelot) | 4k | Python | PDF table extraction, lattice and stream modes. |
 | [tabula-py](https://github.com/chezou/tabula-py) | 2k | Python | Python wrapper for Tabula. ⚠️ |
@@ -204,7 +204,7 @@ Pull clean text out of messy HTML. Essential for LLM/RAG pipelines.
 | Tool | Stars | Language | Description |
 |------|-------|----------|-------------|
 | [Tesseract](https://github.com/tesseract-ocr/tesseract) | 78k | C++ | Google's OCR engine, 100+ languages. |
-| [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 93k | Python | Lightweight OCR, 100+ languages with LLM integration. |
+| [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 94k | Python | Lightweight OCR, 100+ languages with LLM integration. |
 | [EasyOCR](https://github.com/JaidedAI/EasyOCR) | 30k | Python | Ready-to-use OCR, 80+ languages, PyTorch. |
 | [pytesseract](https://github.com/madmaze/pytesseract) | 6k | Python | Python wrapper for Tesseract. |
 
