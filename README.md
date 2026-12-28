@@ -37,10 +37,10 @@ LLMs understand page structure, extract via natural language, and output LLM-rea
 
 | Tool | Stars | Language | Description |
 |------|-------|----------|-------------|
-| [Firecrawl](https://github.com/firecrawl/firecrawl) | 223k | TypeScript | Websites → LLM-ready markdown or structured data via API. |
-| [browser-use](https://github.com/browser-use/browser-use) | 124k | Python | AI agents that control a browser to complete tasks autonomously. |
-| [Crawl4AI](https://github.com/unclecode/crawl4ai) | 89k | Python | LLM-friendly web crawler with structured extraction. |
-| [Docling](https://github.com/docling-project/docling) | 72k | Python | IBM, parse PDFs, DOCX into AI-ready output. |
+| [Firecrawl](https://github.com/firecrawl/firecrawl) | 225k | TypeScript | Websites → LLM-ready markdown or structured data via API. |
+| [browser-use](https://github.com/browser-use/browser-use) | 125k | Python | AI agents that control a browser to complete tasks autonomously. |
+| [Crawl4AI](https://github.com/unclecode/crawl4ai) | 90k | Python | LLM-friendly web crawler with structured extraction. |
+| [Docling](https://github.com/docling-project/docling) | 73k | Python | IBM, parse PDFs, DOCX into AI-ready output. |
 | [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | 33k | Python | Graph pipelines + LLMs to extract data via plain English. |
 | [Stagehand](https://github.com/browserbase/stagehand) | 26k | TypeScript | Browser automation combining natural language with code precision. |
 | [Skyvern](https://github.com/Skyvern-AI/skyvern) | 24k | Python | Browser workflows with computer vision + LLMs, no selectors needed. |
@@ -56,13 +56,13 @@ The cat-and-mouse game of modern scraping.
 
 | Tool | Stars | Language | Description |
 |------|-------|----------|-------------|
-| [Scrapling](https://github.com/D4Vinci/Scrapling) | 110k | Python | Adaptive scraping with built-in anti-detection and auto-matching. |
+| [Scrapling](https://github.com/D4Vinci/Scrapling) | 111k | Python | Adaptive scraping with built-in anti-detection and auto-matching. |
 | [SeleniumBase](https://github.com/seleniumbase/SeleniumBase) | 13k | Python | Browser automation with UC (Undetected Chrome) mode. |
 | [Camoufox](https://github.com/daijro/camoufox) | 15k | Python | Firefox-based browser automation project with fingerprint-management features. |
 | [curl_cffi](https://github.com/lexiforest/curl_cffi) | 7k | Python | HTTP client with browser TLS/JA3/HTTP2 fingerprint impersonation. |
 | [Nodriver](https://github.com/ultrafunkamsterdam/nodriver) | 5k | Python | Successor to undetected-chromedriver, direct CDP, no WebDriver. |
 | [Botasaurus](https://github.com/omkarcloud/botasaurus) | 6k | Python | Scraping framework with anti-detection, parallelism, and caching. |
-| [Patchright](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright) | 5k | JavaScript | Undetected Playwright fork that passes bot detection. |
+| [Patchright](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright) | 6k | JavaScript | Undetected Playwright fork that passes bot detection. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
@@ -72,7 +72,7 @@ Connect LLM agents (Claude, GPT, etc.) directly to scraping tools.
 
 | Server | Stars | Description |
 |--------|-------|-------------|
-| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | 41k | Browser automation via accessibility snapshots (by Microsoft). |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | 42k | Browser automation via accessibility snapshots (by Microsoft). |
 | [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) | 8k | Web scraping and search in Claude/Cursor via Firecrawl API. |
 | [Browserbase MCP](https://github.com/browserbase/mcp-server-browserbase) | 3k | Cloud browser control with Stagehand AI. Archived. ⚠️ |
 | [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) | 3k | Web access with geo-unblocking and bot evasion. |
@@ -86,7 +86,7 @@ The foundation for dynamic/JS-heavy scraping.
 | Tool | Stars | Language | Description |
 |------|-------|----------|-------------|
 | [Puppeteer](https://github.com/puppeteer/puppeteer) | 96k | JavaScript | Google's Chrome/Firefox control via DevTools Protocol. |
-| [Playwright](https://github.com/microsoft/playwright) | 103k | Multi | Cross-browser automation (Chromium, Firefox, WebKit) by Microsoft. |
+| [Playwright](https://github.com/microsoft/playwright) | 104k | Multi | Cross-browser automation (Chromium, Firefox, WebKit) by Microsoft. |
 | [Selenium](https://github.com/SeleniumHQ/selenium) | 35k | Multi | The OG browser automation (W3C WebDriver standard). |
 | [Crawlee](https://github.com/apify/crawlee) | 27k | TypeScript | Scraping/automation library with proxy rotation by Apify. |
 
@@ -177,7 +177,7 @@ Pull clean text out of messy HTML. Essential for LLM/RAG pipelines.
 
 | Tool | Stars | Description |
 |------|-------|-------------|
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 217k | YouTube and 1000+ sites (fork of youtube-dl). |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 219k | YouTube and 1000+ sites (fork of youtube-dl). |
 | [lux](https://github.com/iawia002/lux) | 32k | Go video downloader, 40+ sites (formerly annie). |
 | [spotdl](https://github.com/spotDL/spotify-downloader) | 27k | Spotify tracks/playlists with metadata and album art. |
 | [gallery-dl](https://github.com/mikf/gallery-dl) | 21k | Image galleries from 100+ sites (Pixiv, Twitter, Reddit). |
@@ -188,7 +188,7 @@ Pull clean text out of messy HTML. Essential for LLM/RAG pipelines.
 
 | Tool | Stars | Language | Description |
 |------|-------|----------|-------------|
-| [Docling](https://github.com/docling-project/docling) | 72k | Python | IBM, PDFs, DOCX, PPTX into AI-ready output. |
+| [Docling](https://github.com/docling-project/docling) | 73k | Python | IBM, PDFs, DOCX, PPTX into AI-ready output. |
 | [Unstructured](https://github.com/Unstructured-IO/unstructured) | 16k | Python | ETL pipeline for documents → structured data for LLMs. |
 | [pdfplumber](https://github.com/jsvine/pdfplumber) | 11k | Python | Text, tables, and layout from PDFs with precision. |
 | [PyMuPDF](https://github.com/pymupdf/PyMuPDF) | 11k | Python | Fast PDF/XPS/EPUB extraction and rendering. |
