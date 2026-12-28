@@ -76,6 +76,7 @@ Connect LLM agents (Claude, GPT, etc.) directly to scraping tools.
 | [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) | 8k | Web scraping and search in Claude/Cursor via Firecrawl API. |
 | [Browserbase MCP](https://github.com/browserbase/mcp-server-browserbase) | 3k | Cloud browser control with Stagehand AI. Archived. ⚠️ |
 | [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) | 3k | Web access with geo-unblocking and bot evasion. |
+| [MartLLM MCP](https://github.com/AL-Global-Org/martllm) | <100 | Reads a product page into a structured brand kit and edits screenshots; media models behind it, not a crawler. Commercial. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
